@@ -1,6 +1,6 @@
 # SilkThread
 
-A free 107 % completion tracker for *Hollow Knight: Silksong* (Sea of Sorrow DLC included):
+A free Any % completion tracker for *Hollow Knight: Silksong* (Sea of Sorrow DLC included):
 it reads your save, shows what is left, with an interactive map, Hornet's live position
 and a small window to keep next to the game.
 
